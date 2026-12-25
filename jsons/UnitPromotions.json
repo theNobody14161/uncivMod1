@@ -2,7 +2,7 @@
 {
 		"name": "Vow of the Invincible",
 		"prerequisites": ["Barrage III","Accuracy III","Drill III","Shock III","Logistics","March","Medic II"],
-		"uniques": ["[+20]% Strength <when defending>", "[+30]% Strength <when above [70] HP> <when defending>", "Heals [20] damage if it kills a unit <when defending>"],
+		"uniques": ["[+20]% Strength <when defending>", "[+30]% Strength <when above [70] HP> <when defending>", "Heals [20] damage if it kills a unit <when defending>", "Unit will heal every turn, even if it performs an action"],
 		"unitTypes": ["Sword","Gunpowder","Mounted","Scout","Siege","Archery","Ranged Gunpowder","Armored","Melee Water","Ranged Water","Submarine"],
 		"row": 1,
 		"column": 0
@@ -192,7 +192,7 @@
 	{
 		"name": "Blitz",
 		"prerequisites": ["Shock III","Drill III"],
-		"uniques": ["[1] additional attacks per turn"],
+		"uniques": ["[1] additional attacks per turn", "Ignores Zone of Control"],
 		"unitTypes": ["Sword","Gunpowder","Mounted","Armored"],
         "column": 6,
         "row": 4
